@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodHub | Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header inner-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">FoodHub</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="category.html">Category</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="login.html">Login</a>
+          <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+          <button class="cart-toggle" aria-label="Open cart">🛒 <span class="cart-count">0</span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-content container">
+      <section class="page-head reveal">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact us anytime</h1>
+        <p>We are ready to answer questions about orders, delivery, and catering.</p>
+      </section>
+
+      <section class="contact-grid reveal">
+        <form class="contact-form">
+          <input type="text" placeholder="Name" />
+          <input type="email" placeholder="Email" />
+          <input type="tel" placeholder="Phone" />
+          <textarea rows="5" placeholder="Message"></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <div class="contact-info">
+          <h3>Visit us</h3>
+          <p>123 Food Street, Downtown</p>
+          <p>hello@foodhub.com</p>
+          <p>+1 234 567 890</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="map-card reveal">
+        <iframe src="https://www.google.com/maps?q=Phnom%20Penh&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+    </main>
+
+    <aside class="cart-sidebar" aria-label="Shopping cart">
+      <div class="cart-header"><h3>Your Cart</h3><button class="close-cart">✕</button></div>
+      <div class="cart-items"></div>
+      <div class="cart-footer"><div class="cart-total">Total: <span>$0.00</span></div><div class="cart-actions"><button class="clear-cart">Clear Cart</button><button class="checkout-btn btn btn-primary">Checkout</button></div></div>
+    </aside>
+
+    <div class="payment-modal hidden" aria-hidden="true">
+      <div class="payment-card">
+        <button class="payment-close" aria-label="Close payment">✕</button>
+        <h3>Payment Details</h3>
+        <p class="payment-total">Amount due: <strong>$0.00</strong></p>
+        <form class="payment-form">
+          <input class="payment-input" type="text" placeholder="Cardholder Name" required />
+          <input class="payment-input" type="text" placeholder="Card Number" required maxlength="19" />
+          <div class="payment-row">
+            <input class="payment-input" type="text" placeholder="Expiry MM/YY" required maxlength="5" />
+            <input class="payment-input" type="text" placeholder="CVV" required maxlength="4" />
+          </div>
+          <input class="payment-input delivery-address hidden" type="text" placeholder="Delivery Address" />
+          <button type="submit" class="btn btn-primary">Pay Now</button>
+          <p class="payment-message"></p>
+        </form>
+      </div>
+    </div>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h3>FoodHub</h3><p>Fast food delivered fresh.</p></div>
+        <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="category.html">Category</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+        <div><h3>Contact</h3><p>hello@foodhub.com</p><p>+1 234 567 890</p><p>123 Food Street</p></div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> FoodHub. All rights reserved.</div>
+    </footer>
+
+    <script src="../js/cart.js"></script>
+    <script src="../js/app.js"></script>
+  </body>
+</html>

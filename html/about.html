@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodHub | About Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="site-header inner-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">FoodHub</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="category.html">Category</a>
+          <a href="about.html" class="active">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="login.html">Login</a>
+          <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+          <button class="cart-toggle" aria-label="Open cart">🛒 <span class="cart-count">0</span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-content container">
+      <section class="page-head reveal">
+        <p class="eyebrow">Our story</p>
+        <h1>About FoodHub</h1>
+        <p>We believe great food can be delivered fast without losing quality or care.</p>
+      </section>
+
+      <section class="about-grid reveal">
+        <article class="info-card">
+          <h3>Restaurant Story</h3>
+          <p>FoodHub started as a small family kitchen and grew into a favorite destination for fast, fresh, and flavorful meals.</p>
+        </article>
+        <article class="info-card">
+          <h3>Mission</h3>
+          <p>To make delicious food accessible anytime with convenient ordering and dependable delivery.</p>
+        </article>
+        <article class="info-card">
+          <h3>Vision</h3>
+          <p>To become the most loved food ordering experience by combining technology, quality, and hospitality.</p>
+        </article>
+      </section>
+
+      <section class="team-section reveal">
+        <h2>Meet the Team</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <h3>Mia</h3>
+            <p>Founder & Chef</p>
+          </article>
+          <article class="team-card">
+            <h3>James</h3>
+            <p>Operations Lead</p>
+          </article>
+          <article class="team-card">
+            <h3>Lina</h3>
+            <p>Customer Experience</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-sidebar" aria-label="Shopping cart">
+      <div class="cart-header"><h3>Your Cart</h3><button class="close-cart">✕</button></div>
+      <div class="cart-items"></div>
+      <div class="cart-footer"><div class="cart-total">Total: <span>$0.00</span></div><div class="cart-actions"><button class="clear-cart">Clear Cart</button><button class="checkout-btn btn btn-primary">Checkout</button></div></div>
+    </aside>
+
+    <div class="payment-modal hidden" aria-hidden="true">
+      <div class="payment-card">
+        <button class="payment-close" aria-label="Close payment">✕</button>
+        <h3>Payment Details</h3>
+        <p class="payment-total">Amount due: <strong>$0.00</strong></p>
+        <form class="payment-form">
+          <input class="payment-input" type="text" placeholder="Cardholder Name" required />
+          <input class="payment-input" type="text" placeholder="Card Number" required maxlength="19" />
+          <div class="payment-row">
+            <input class="payment-input" type="text" placeholder="Expiry MM/YY" required maxlength="5" />
+            <input class="payment-input" type="text" placeholder="CVV" required maxlength="4" />
+          </div>
+          <input class="payment-input delivery-address hidden" type="text" placeholder="Delivery Address" />
+          <button type="submit" class="btn btn-primary">Pay Now</button>
+          <p class="payment-message"></p>
+        </form>
+      </div>
+    </div>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h3>FoodHub</h3><p>Modern food ordering with a friendly experience.</p></div>
+        <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="category.html">Category</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+        <div><h3>Contact</h3><p>hello@foodhub.com</p><p>+1 234 567 890</p><p>123 Food Street</p></div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> FoodHub. All rights reserved.</div>
+    </footer>
+
+    <script src="../js/cart.js"></script>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
